@@ -2,11 +2,11 @@
 ***
 
 ## > > > > > > >> > > > > >  Tecnológico de Costa Rica
-###> > > > > > > > > > > > > > > > Monster TECG
+### > > > > > > > > > > > > > > > > Monster TECG
 ### > > > > > > > > > > > > > > > > > Profesor
-###> > > > > > > > > > > > > > Isaac Ramirez Herrera
+### > > > > > > > > > > > > > > Isaac Ramirez Herrera
 ### > > > > > > > > > > > > > > > > Estudientes
-### > > > > > > > > > > > > >> Fernando Monge Ramirez
-### Oscar Soto Varela
+### > > > > > > > > > > > > > > Fernando Monge Ramirez
+### > > > > > > > > > > > > > > > > > > Oscar Soto Varela
 
 ***
