@@ -2,7 +2,7 @@
 ***
 
 ## > > > > > > >> > > > > >  Tecnológico de Costa Rica
-### > > > > > > > > > > > > > > > > Monster TECG
+### .                              Monster TECG
 ### > > > > > > > > > > > > > > > > > Profesor
 ### > > > > > > > > > > > > > > Isaac Ramirez Herrera
 ### > > > > > > > > > > > > > > > > Estudientes
