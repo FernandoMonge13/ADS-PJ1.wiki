@@ -4,7 +4,7 @@
 ### Monster TECG
 ### Profesor
 ### Isaac Ramirez Herrera
-### Estudientes
+### Estudiantes
 ### Fernando Monge Ramirez
 ### Oscar Soto Varela
 ### CE-1103
