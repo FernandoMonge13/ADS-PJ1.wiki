@@ -6,7 +6,91 @@ A continuación se detalla la implementación de algunos de los algoritmos imple
 
 ### Introdución 
 
-Antes que nada, cabe aclarar que las jugadas realizadas tanto por el jugador como el oponente, siempre pasan por determinados métodos de la clase _Player_, donde se maneja la lógica de cada carta. Además, cada turno se ejecutan los siguientes 2 métodos para 
+Antes que nada, cabe aclarar que las jugadas realizadas tanto por el jugador como el oponente, siempre pasan por determinados métodos de la clase _Player_, donde se maneja la lógica de cada carta. Además, cada turno se ejecutan los siguientes 2 métodos para el jugador y el oponente respectivamente, para primero determinar el tipo de carta invocado y llevar a cabo un protocolo determinado.
+
+`public static void playMyTurn(Card card){
+
+        String cardType = card.type;
+
+        if (!maxPower) {
+            mana -= card.manaCost;
+            regulateMana();
+        }
+
+        if(cardType.equals("Minion")) {
+
+            if (secret.equals("Devastation")) {
+                playSound("33");
+                secret = "";
+            }
+            else if (secret.equals("Claw Grinding")){
+                mana += 100;
+                secret = "";
+            }
+
+        }
+        else if (cardType.equals("Spell")){
+
+            if (secret.equals("Discover Magic")){
+                playSound("37");
+            }
+            playSpell(card);
+        }
+        else if(cardType.equals("skip turn")){
+
+            if (secret.equals("Magic Circle")){
+                playSound("35");
+            }
+        }
+
+        else if (cardType.equals("Secret")){
+
+            secret = card.cardName;
+        }
+    }`
+***
+
+`public static boolean opponentPlay(Card card){
+
+        String cardType = card.type;
+
+        if (cardType.equals("Minion")){
+
+            card = counterSecret(card);
+            life -= card.damage;
+            if(secret.equals("Death")){
+                playSound("36");
+            }
+            return false;
+        }
+
+        else if (cardType.equals("Spell")){
+            if (secret.equals("Golem of Mana")){
+                mana += card.manaCost;
+                regulateMana();
+                secret = "";
+            }
+            return opponentSpell(card);
+        }
+
+        else if(cardType.equals("skip turn")){
+
+            if (secret.equals("Storm")){
+                playSound("34");
+            }
+            return false;
+        }
+
+        else if(cardType.equals("Secret")){
+            if (secret.equals("Storm")){
+                playSound("34");
+            }
+        }
+
+        return false;
+
+
+    }`
 
 
 
