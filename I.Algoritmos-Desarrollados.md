@@ -36,6 +36,7 @@ En el caso del jugador que invoca la carta, esta primero será identificada por 
 
 `
 public class Player {
+
  public static void playMyTurn(Card card){
 tring cardType = card.type;
 
