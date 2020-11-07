@@ -147,7 +147,7 @@ En el caso del jugador que invoca la carta, esta primero será identificada por 
         }
     }`
 
-En el caso del oponente, primero se ejecuta el método _oppponentPlay_ ya mostrado para determinar la categoría de la carta y luego pasa al método _opponentSpell_ donde de forma muy similar al método anterior se lleva a cabo un evento según la carta.
+En el caso del oponente, primero se ejecuta el método _oppponentPlay_ ya mostrado, para determinar la categoría de la carta y luego pasa al método _opponentSpell_ donde de forma muy similar al método anterior, se lleva a cabo un evento según la carta.
 
 ***
 
