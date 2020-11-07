@@ -153,7 +153,7 @@ En el caso del oponente, primero se ejecuta el método _oppponentPlay_ ya mostra
 
 ### Cartas de Secretos
 
-Para estas cartas se determinó una atributo String en la clase Player, este contiene el nombre de carta de tipo secreto que está esperando a que suceda un evento determinado. En el caso de que ninguna carta de tipo Secreto esté activada, el atributo contendrá un String vacío (""). 
+Para estas cartas se determinó un atributo String en la clase Player, este contiene el nombre de carta de tipo secreto que está esperando a que suceda un evento determinado. En el caso de que ninguna carta de tipo Secreto esté activada, el atributo contendrá un String vacío (""). 
 Para la activación del efecto de estas cartas, se tiene diferentes condiciones justo antes de que se ejecute un código donde ocurra un efecto que pueda activar una carta de tipo secreto. A continuación se muestra un ejemplo de estas condiciones, donde justo antes de invocar una carta de tipo Hechizo se verifica si la carta de tipo Secreto _Discover Magic_, está activa, en cuyo caso se llevará a cabo un determinado evento antes de invocar el hechizo.
 
 ` public static void playMyTurn(Card card){
