@@ -98,7 +98,7 @@ Antes que nada, cabe aclarar que las jugadas realizadas tanto por el jugador com
 
 Para las cartas de esbirros, el algoritmo es muy sencillo. En la lógica por parte del jugador que invocó la carta, el método _playMyTurn_ indentificará que la carta invocada es de tipo Esbirro, por lo que solo reducirá el mana del jugador, si el efecto de la carta Poder Supremo no se encuentra activa.
 
-Para el oponente, la carta recibida será identificada por el método _opponentPlay_ y se reducirá la vida del oponente según la cifra indicada en el atributo _damage_ de la carta, como se observa en el método mostrado anteriormente. Parte del código mostrado será explicado más a detalle en las cartas de secretos.
+Para el oponente, la carta recibida será identificada por el método _opponentPlay_ y se reducirá la vida del oponente según la cifra indicada en el atributo _damage_ de la carta, como se observa en el método mostrado anteriormente.
 
 ***
 
