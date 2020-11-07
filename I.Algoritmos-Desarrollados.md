@@ -33,7 +33,9 @@ public static boolean opponentPlay(Card card){
 
 Para la mayoría de estas cartas se emplean 2 métodos de la clase _Player_, para llevar a cabo su respectivo efecto.
 En el caso del jugador que invoca la carta, esta primero será identificada por el método _playMyTurn_, donde se cobrará el mana determinado y pasará a otro método. 
-`public class Player {
+
+`
+public class Player {
  public static void playMyTurn(Card card){
 tring cardType = card.type;
 
