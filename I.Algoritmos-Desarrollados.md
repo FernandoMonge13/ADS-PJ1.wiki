@@ -12,6 +12,7 @@ Para las cartas de esbirros, el algoritmo es muy sencillo. En la lógica por par
 Para el oponente, la carta recibida será identificada por el método _opponentPlay_ y se reducirá la vida del oponente según la cifra indicada en el atributo _damage_ de la carta como se observa en el fragmento de código a continuación.
 
 `public class Player {
+
 public static boolean opponentPlay(Card card){
 
         String cardType = card.type;
