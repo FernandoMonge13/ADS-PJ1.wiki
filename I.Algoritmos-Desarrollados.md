@@ -92,7 +92,7 @@ Antes que nada, cabe aclarar que las jugadas realizadas tanto por el jugador com
 
     }`
 
-
+***
 
 ### Cartas de Esbirros 
 
@@ -100,8 +100,9 @@ Para las cartas de esbirros, el algoritmo es muy sencillo. En la lógica por par
 
 Para el oponente, la carta recibida será identificada por el método _opponentPlay_ y se reducirá la vida del oponente según la cifra indicada en el atributo _damage_ de la carta como se observa en el método mostrado anteriormente. Parte del código mostrado será explicado más a detalle en las cartas de secretos.
 
+***
 
-### Cartas Hechizos
+### Cartas de Hechizos
 
 En el caso del jugador que invoca la carta, esta primero será identificada por el método _playMyTurn_ mostrado anteriormente, donde se cobrará el mana correspondiente y se pasará al método _playSpell_ donde se llevan a cabo ciertos eventos determinados si estos afectan al jugador que invoca la carta, si la carta no afecta al invocador, no ocurrirá nada en este método. A continuación se muestra el método mecionado.
 
@@ -146,3 +147,27 @@ En el caso del jugador que invoca la carta, esta primero será identificada por 
         }
     }`
 
+En el caso del oponente, primero se ejecuta el método _oppponentPlay_ ya mostrado para determinar la categoría de la carta y luego pasa al método _opponentSpell_ donde de forma muy similar al método anterior se lleva a cabo un evento según la carta.
+
+***
+
+### Cartas de Secretos
+
+Para estas cartas se determinó una atributo String en la clase Player, este contiene el nombre de carta de tipo secreto que está esperando a que suceda un evento determinado. En el caso de que ninguna carta de tipo Secreto esté activada, el atributo contendrá un String vacío (""). 
+Para la activación del efecto de estas cartas, se tiene diferentes condiciones justo antes de que se ejecute un código donde ocurra un efecto que pueda activar una carta de tipo secreto. A continuación se muestra un ejemplo de estas condiciones, donde justo antes de invocar una carta de tipo Hechizo se verifica si la carta de tipo Secreto _Discover Magic_, está activa, en cuyo caso se llevará a cabo un determinado evento antes de invocar el hechizo.
+
+` public static void playMyTurn(Card card){
+
+        String cardType = card.type;
+
+        if (!maxPower) {
+            mana -= card.manaCost;
+            regulateMana();
+        }
+
+        if (cardType.equals("Spell")){
+
+            if (secret.equals("Discover Magic")){
+                playSound("37");
+            }
+            playSpell(card);`
