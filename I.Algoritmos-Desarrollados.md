@@ -6,7 +6,7 @@ A continuación se detallan algunos de los algoritmos implementados para resolve
 
 ### Introdución 
 
-Antes que nada, cabe aclarar que las jugadas realizadas tanto por el jugador como el oponente, siempre pasan por determinados métodos de la clase _Player_, donde se maneja la lógica de cada carta. Además, cada turno se ejecutan los siguientes 2 métodos para el jugador y el oponente respectivamente, para primero determinar el tipo de carta invocado y llevar a cabo un protocolo en específico.
+Antes que nada, cabe aclarar que las jugadas realizadas tanto por el jugador como el oponente, siempre pasan por determinados métodos de la clase _Player_, donde se maneja la lógica de cada carta. Además, cada turno se ejecutan los siguientes 2 métodos para el jugador y el oponente respectivamente, para primero determinar el tipo de carta invocada y llevar a cabo un protocolo en específico.
 
 `public static void playMyTurn(Card card){
 
