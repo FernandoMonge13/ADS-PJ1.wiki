@@ -12,8 +12,6 @@ Para las cartas de esbirros, el algoritmo es muy sencillo. En la lógica por par
 Para el oponente, la carta recibida será identificada por el método _opponentPlay_ y se reducirá la vida del oponente según la cifra indicada en el atributo _damage_ de la carta como se observa en el fragmento de código a continuación. Parte del código mostrado será explicado más a detalle en las cartas de secretos.
 
 `
-public class Player {
-
 public static boolean opponentPlay(Card card){
 
         String cardType = card.type;
@@ -27,7 +25,7 @@ public static boolean opponentPlay(Card card){
             }
             return false;
         }
-}`
+`
 
 ### Cartas Hechizos
 
@@ -35,9 +33,7 @@ Para la mayoría de estas cartas se emplean 2 métodos de la clase _Player_, par
 En el caso del jugador que invoca la carta, esta primero será identificada por el método _playMyTurn_, donde se cobrará el mana determinado y pasará a otro método. 
 
 `
-public class Player {
-
-    public static void playMyTurn(Card card){
+public static void playMyTurn(Card card){
 
         String cardType = card.type;
 
