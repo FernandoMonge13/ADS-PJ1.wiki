@@ -104,7 +104,7 @@ Para el oponente, la carta recibida será identificada por el método _opponentP
 
 ### Cartas de Hechizos
 
-En el caso del jugador que invoca la carta, esta primero será identificada por el método _playMyTurn_ mostrado anteriormente, donde se cobrará el mana correspondiente y se pasará al método _playSpell_ donde se llevan a cabo ciertos eventos determinados si estos afectan al jugador que invoca la carta, si la carta no afecta al invocador, no ocurrirá nada en este método. A continuación se muestra el método mecionado.
+En el caso del jugador que invoca la carta, esta primero será identificada por el método _playMyTurn_ mostrado anteriormente, donde se cobrará el mana correspondiente y se pasará al método _playSpell_ donde se llevan a cabo ciertos eventos si estos afectan al jugador que invoca la carta, si la carta no afecta al invocador, no ocurrirá nada en este método. A continuación se muestra el método mecionado.
 
 `private static void playSpell(Card card){
 
