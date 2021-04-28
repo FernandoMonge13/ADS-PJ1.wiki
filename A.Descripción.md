@@ -7,3 +7,4 @@ Inicialmente cada jugador contara con un conjunto de cuatro cartas aleatorias en
 El jugador ya sea el anfitrión como el invitado contaran con la posibilidad de utilizar una única carta por turno, a menos de que cuente con una carta que modifique lo anterior descrito, adicional-mente ambos jugadores tendrán la posibilidad de saltar su propio turno si así lo desean.
 
 Finalmente ambos jugadores contaran con una vida inicial, como se menciono anterior-mente, esta sera la que determinara que jugador ha ganado la partida, por otro lado, para obtención de nuevas cartas cada jugador contara con un mana, el cual ira aumentando a medida que avance la partida, y este disminuirá cada vez que el jugador implemente o utilice alguna de las cartas que se encuentran en la mano. 
+
